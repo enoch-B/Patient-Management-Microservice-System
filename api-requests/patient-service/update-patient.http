@@ -1,0 +1,12 @@
+### update patient information
+ PUT http://localhost:4000/api/patients/update/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "eben",
+  "address": "Addis Ababa",
+  "email": "test@example.com",
+  "dateOfBirth": "2004-06-15"
+
+}
+###
